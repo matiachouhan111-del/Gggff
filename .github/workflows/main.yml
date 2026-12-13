@@ -1,6 +1,6 @@
-name: Build Android APK
+- name: Grant execute permission for gradlew
+  run: chmod +x gradlew
 
-on:
   push:
     branches: [ "main", "master" ]
   workflow_dispatch:
